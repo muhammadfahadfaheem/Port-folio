@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PORTFOLIO </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            background: #0f172a; color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header{
+
+            text-align: center;
+            padding: 60px 20px  ;
+            background: linear-gradient(1335deg, #1e293b , #0f172a);
+            animation: fadeIN 1.5s ease;
+        }
+
+        header img {
+            width: 140px; height: 140px; border-radius: 50%;
+            border: 4px solid #38bdf8;
+            object-fit: cover;
+            margin-bottom: 20px;
+            animation: ScaleUp 1.2s ease ;
+        }
+        h1{ font-size: 2.2rem; color: #38bdf8;}
+        h2{ color: #38bdf8; margin-bottom: 10px;}
+
+        .btn{
+            display: inline-block;
+            margin: 10px 5px;
+            padding: 12px 24px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover{ background: #0ea5e9;transform: translateY(-3px);}
+        section{ max-width: 900px ; margin: 40px auto; padding: 0 20px;}
+        
+        .skills, .projects{
+            display: grid;
+            grid-template-columns: repeat(auto-fit ,minmax(200px,1r));
+            gap: 15px;       
+            margin-top: 20px;  
+        }
+        .card{
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover{ transform: translateY(-5px); box-shadow: 0 0 15px #38bdf820;}
+        footer { text-align: center; padding: 30px; background: #0f172a; color: #94a3b8;}
+        @keyframes fadeIn {from{opacity: 0} to { opacity: 1 }}
+        @keyframes scaleUP { from{transform: scale(0)}to {transform: scale(1)}}
+    
+         
+    </style>
+</head>
+<body>
+
+    <!-- Header  -->
+    <header>
+        <img src="FAHAD IMG.jpeg" alt="M : FAHAD FAHEEM">
+        <h1> MUHAMMAD FAHAD FAHEEM </h1>
+        <p>Full Stack Developer |  SMIT Sayalni Mass IT Program Student </p>
+         <a href="#contact" class="btn">Hire Me </a>
+         <a href="#Projects" class="btn" style="background: #334155; color: #e2e8f0;">View Work</a>
+    </header>
+
+    <!-- Section  About Me  -->
+         <section>
+            <h2> About ME </h2>
+            <p> I'm a Full Stack Developer currently studying at SMIT Saylani Mass IT Program . My Fronted is Completed and I'm now learning BackEnd , Databases , and App Development . Looking for an Internship to Grow and Contribute  to real Projects . </p>
+         </section>    
+
+         <!-- Skills  -->
+         <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="card">HTML5</div>
+                <div class="card">CSS3</div>
+                <div class="card">JavaScript</div>
+                <div class="card">Bootstrap</div>
+                <div class="card">Git & GitHub</div>
+                <div class="card">learning Node.js, MongoDB , React </div>
+            </div>
+         </section>
+
+         <!-- Projects  -->
+         <section id="Projects">
+            <h2>Projects</h2>
+            <div class="Projects">
+                <div class="card">
+                    <h3>Traffic Light Animation</h3>
+                    <p>Built Using HTML & CSS Keyfrmes . First Project to Practice animations .</p>
+                    <a href="#" class="btn">Live Demo </a>
+                </div>
+            </div>
+         </section>
+
+         <!-- Contact  -->
+
+         <Section id="contact">
+            <h2>Contact</h2>
+            <div class="card">
+                <p><strong>📞Phone:</strong> +92 322 0284299</p>
+                <p><strong>📩Email:</strong> fahadfahim945@gmail.com </p>
+                <p><strong>📍Location :</strong> Sindh, Pakistan</p>
+                <p><strong>🔗LinkedIn:</strong><a href="#" style="color: #38bdf8;">Visit  LinkedIN Profile </a> </p>
+            </div>
+         </Section>
+
+         <!-- Footer  -->
+        
+         <footer>
+            <p>©2026 MUhammad Fahad Faheem . Built With 🧡</p>
+         </footer>
+</body>
+</html>
